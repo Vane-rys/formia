@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>Formia — Formularios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0B6E63}a:hover{color:#08544B}
+</style>
+<style>html,body{height:100%}a[href="#"]{cursor:default}</style>
+</head>
+<body>
+<div style="position: relative; display: flex; height: var(--page-h, 100vh); min-height: 640px; overflow: hidden; background: #F5F7FA; font-family: 'Inter', system-ui, sans-serif; color: #0F1B2A">
+  <div style="flex: 0 0 264px; height: 100%; overflow-y: auto; display: flex; flex-direction: column; background: #0B1E33">
+<aside style="width: 264px; min-height: 100%; flex: 1 0 auto; box-sizing: border-box; padding: 20px 16px; display: flex; flex-direction: column; gap: 24px; background: #0B1E33; color: #B4C1CF; font-family: 'Inter', system-ui, sans-serif; font-size: 14px">
+<div style="display: flex; align-items: center; gap: 12px; padding: 4px 12px"><svg width="28" height="28" viewBox="0 0 48 48" role="img" aria-label="Formia" style="display: block; flex: none"><rect x="7" y="7" width="9" height="34" rx="4.5" fill="#2DD4BF"/><rect x="20" y="7" width="21" height="9" rx="4.5" fill="#FFFFFF"/><rect x="20" y="20" width="14" height="9" rx="4.5" fill="#FFFFFF"/></svg><span style="font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; font-weight: 800; letter-spacing: -0.035em; font-size: 23px; color: #FFFFFF">formia</span></div>
+<nav aria-label="Principal" style="display: flex; flex-direction: column; gap: 2px"><span style="padding: 0px 12px 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8496AA">Menú</span><a href="#" style="background: transparent; color: #B4C1CF; font-weight: 500; display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; text-decoration: none; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Dashboard</a><a href="Indicadores.html" style="background: transparent; color: #B4C1CF; font-weight: 500; display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; text-decoration: none; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>Indicadores</a><a href="#" style="background: transparent; color: #B4C1CF; font-weight: 500; display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; text-decoration: none; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Escenarios</a><a href="Main.html" style="background: transparent; color: #B4C1CF; font-weight: 500; display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; text-decoration: none; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Proyectos</a><a href="#" style="background: transparent; color: #B4C1CF; font-weight: 500; display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; text-decoration: none; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20V10M12 20V4M18 20v-7"/></svg>Métricas</a><a href="#" style="background: transparent; color: #B4C1CF; font-weight: 500; display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; text-decoration: none; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>Plantillas</a><a href="Formularios.html" style="background: rgba(45,212,191,0.14); color: #FFFFFF; font-weight: 600; box-shadow: inset 3px 0 0 #2DD4BF; display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; text-decoration: none; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>Formularios</a><a href="#" style="background: transparent; color: #B4C1CF; font-weight: 500; display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; text-decoration: none; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M17 4a4 4 0 0 1 0 8M22 21a7 7 0 0 0-4-6.3"/></svg>Usuarios</a></nav>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 12px">
+<button type="button" style="display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px 11px; border: 1px solid #1F3A57; border-radius: 10px; background: #102740; color: #FFFFFF; font: 500 13px 'Inter', sans-serif; text-align: left; cursor: pointer"><span style="flex: 0 0 18px; color: #2DD4BF; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M8 7h4M8 11h4M8 15h4M2 21h20"/></svg></span><span style="display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0"><span style="font-size: 11px; color: #8496AA">Organización</span><span style="font-weight: 600">Viento Claro</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8496AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5M7 9l5-5 5 5"/></svg></button>
+<div style="display: flex; flex-direction: column; gap: 2px"><a href="Configuracion.html" style="background: transparent; color: #B4C1CF; font-weight: 500; display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; text-decoration: none; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>Configuración</a></div>
+<a href="Perfil.html" style="display: flex; align-items: center; gap: 10px; padding: 12px 12px 12px 5px; border-top: 1px solid #1F3A57; color: #FFFFFF; text-decoration: none; "><span style="flex: 0 0 32px; height: 32px; border-radius: 50%; background: #2DD4BF; color: #0B1E33; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px">SM</span><span style="display: flex; flex-direction: column; gap: 2px; flex: 1"><span style="font-weight: 600; font-size: 14px">Sofía Méndez</span><span style="font-size: 12px; color: #8496AA">Ver perfil</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8496AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+</div></aside>
+  </div>
+  <main style="flex: 999 1 560px; min-width: 0; height: 100%; overflow-y: auto; display: flex; flex-direction: column">
+    <header style="position: sticky; top: 0; z-index: 2; flex: none; height: 64px; display: flex; align-items: center; gap: 16px; padding: 0 40px; background: #FFFFFF; border-bottom: 1px solid #E4E8EE">
+      <nav aria-label="Ruta" style="display: flex; align-items: center; gap: 8px; font-size: 14px; color: #5B6878">
+        <a href="#" style="color: #5B6878; text-decoration: none">Inicio</a>
+        <span aria-hidden="true">/</span>
+        <span style="color: #0F1B2A; font-weight: 600">Formularios</span>
+      </nav>
+    </header>
+
+    <div style="width: 100%; max-width: 1200px; box-sizing: border-box; padding: 32px 40px 48px; display: flex; flex-direction: column; gap: 24px">
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <h1 style="margin: 0; font-size: 28px; line-height: 36px; font-weight: 700; letter-spacing: -0.02em">Formularios</h1>
+          <p style="margin: 0; font-size: 15px; color: #5B6878">Gestiona los formularios y su asignación a usuarios.</p>
+        </div>
+        <div style="display: flex; gap: 12px">
+          <button type="button" style="height: 40px; padding: 0 16px; display: inline-flex; align-items: center; gap: 8px; border: 1px solid #D5DBE3; border-radius: 8px; background: #FFFFFF; color: #0F1B2A; font: 600 14px 'Inter', sans-serif; cursor: pointer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg>
+            Asignar usuarios
+          </button>
+          <a href="NuevoFormulario.html" style="height: 40px; padding: 0 16px; display: inline-flex; align-items: center; gap: 8px; border-radius: 8px; background: #0B1E33; color: #FFFFFF; font: 600 14px 'Inter', sans-serif; text-decoration: none">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            Nuevo formulario
+          </a>
+        </div>
+      </div>
+
+      <section aria-label="Resumen" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: #FFFFFF; border: 1px solid #E4E8EE; border-radius: 12px">
+        <div style="padding: 20px 24px; display: flex; flex-direction: column; gap: 4px; border-right: 1px solid #E4E8EE">
+          <span style="font-size: 13px; color: #5B6878; font-weight: 500">Total formularios</span>
+          <span style="font-size: 28px; font-weight: 700; letter-spacing: -0.02em">12</span>
+        </div>
+        <div style="padding: 20px 24px; display: flex; flex-direction: column; gap: 4px; border-right: 1px solid #E4E8EE">
+          <span style="font-size: 13px; color: #5B6878; font-weight: 500">Activos</span>
+          <span style="font-size: 28px; font-weight: 700; letter-spacing: -0.02em">10</span>
+        </div>
+        <div style="padding: 20px 24px; display: flex; flex-direction: column; gap: 4px">
+          <span style="font-size: 13px; color: #5B6878; font-weight: 500">Inactivos</span>
+          <span style="font-size: 28px; font-weight: 700; letter-spacing: -0.02em">2</span>
+        </div>
+      </section>
+
+      <section style="background: #FFFFFF; border: 1px solid #E4E8EE; border-radius: 12px; overflow: hidden">
+        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px; border-bottom: 1px solid #E4E8EE">
+          <div role="tablist" aria-label="Filtrar por frecuencia" style="display: inline-flex; gap: 4px; padding: 4px; background: #EEF1F5; border-radius: 10px">
+            <button type="button" role="tab" aria-selected="true" style="height: 32px; padding: 0 14px; border: 0; border-radius: 7px; background: #FFFFFF; box-shadow: 0 1px 2px rgba(15,27,42,.08); font: 600 13px 'Inter', sans-serif; color: #0F1B2A; cursor: pointer">Todos · 12</button>
+            <button type="button" role="tab" aria-selected="false" style="height: 32px; padding: 0 14px; border: 0; border-radius: 7px; background: transparent; font: 500 13px 'Inter', sans-serif; color: #4A5666; cursor: pointer">Diarios · 10</button>
+            <button type="button" role="tab" aria-selected="false" style="height: 32px; padding: 0 14px; border: 0; border-radius: 7px; background: transparent; font: 500 13px 'Inter', sans-serif; color: #4A5666; cursor: pointer">Semanales · 1</button>
+            <button type="button" role="tab" aria-selected="false" style="height: 32px; padding: 0 14px; border: 0; border-radius: 7px; background: transparent; font: 500 13px 'Inter', sans-serif; color: #4A5666; cursor: pointer">Mensuales · 1</button>
+          </div>
+          <label style="position: relative; display: flex; align-items: center; width: 300px; max-width: 100%">
+            <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Buscar formulario</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5B6878" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="position: absolute; left: 12px"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" placeholder="Buscar por nombre" style="width: 100%; height: 40px; box-sizing: border-box; padding: 0 12px 0 36px; border: 1px solid #D5DBE3; border-radius: 8px; background: #FFFFFF; font: 400 14px 'Inter', sans-serif; color: #0F1B2A">
+          </label>
+        </div>
+
+        <div style="overflow-x: auto">
+          <table style="white-space: nowrap; width: 100%; min-width: 900px; border-collapse: collapse; font-size: 14px">
+            <thead>
+              <tr style="background: #F8FAFC; text-align: left; color: #5B6878; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase">
+                <th scope="col" style="padding: 12px 20px; font-weight: 600">Formulario</th>
+                <th scope="col" style="padding: 12px 12px; font-weight: 600">Frecuencia</th>
+                <th scope="col" style="padding: 12px 12px; font-weight: 600">Plantilla</th>
+                <th scope="col" style="padding: 12px 12px; font-weight: 600">Transpuesto</th>
+                <th scope="col" style="padding: 12px 12px; font-weight: 600">Último período</th>
+                <th scope="col" style="padding: 12px 12px; font-weight: 600">Estado</th>
+                <th scope="col" style="padding: 12px 20px; font-weight: 600; text-align: right"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Acciones</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr style="border-top: 1px solid #EEF1F5">
+                  <td style="padding: 12px 20px">
+                    <div style="display: flex; flex-direction: column; gap: 2px">
+                      <span style="font-weight: 600">Generación diaria</span>
+                      <span style="font-size: 12px; color: #5B6878">#1 · Energía generada por parque</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px"><span style="display: inline-flex; height: 24px; align-items: center; padding: 0 10px; border-radius: 6px; background: #EEF1F5; color: #334155; font-size: 12px; font-weight: 500; white-space: nowrap">Diaria</span></td>
+                  <td style="padding: 12px"><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #334155">Plantilla Generación</span><span style="font-size: 12px; color: #5B6878">Layout: Por fecha</span></div></td>
+                  <td style="padding: 12px; color: #334155">Sí</td>
+                  <td style="padding: 12px; color: #5B6878">Sin registros</td>
+                  <td style="padding: 12px">
+                    
+                      <button type="button" role="switch" aria-checked="true" aria-label="Desactivar Generación diaria" style="display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; font: 500 13px 'Inter', sans-serif; color: #0B6457; cursor: pointer; white-space: nowrap">
+                        <span style="width: 36px; height: 20px; border-radius: 999px; background: #10A08D; position: relative; display: inline-block"><span style="position: absolute; top: 2px; left: 18px; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Activo</button>
+                    
+                    
+                  </td>
+                  <td style="padding: 12px 20px; text-align: right; white-space: nowrap">
+                    <button type="button" aria-label="Editar Generación diaria" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+                    </button>
+                    <button type="button" aria-label="Más acciones para Generación diaria" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+                    </button>
+                  </td>
+                </tr>
+              
+                <tr style="border-top: 1px solid #EEF1F5">
+                  <td style="padding: 12px 20px">
+                    <div style="display: flex; flex-direction: column; gap: 2px">
+                      <span style="font-weight: 600">Resumen mensual</span>
+                      <span style="font-size: 12px; color: #5B6878">#2 · Cierre de producción del mes</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px"><span style="display: inline-flex; height: 24px; align-items: center; padding: 0 10px; border-radius: 6px; background: #EEF1F5; color: #334155; font-size: 12px; font-weight: 500; white-space: nowrap">Mensual</span></td>
+                  <td style="padding: 12px"><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #334155">Plantilla Resumen mensual</span><span style="font-size: 12px; color: #5B6878">Layout: Por característica</span></div></td>
+                  <td style="padding: 12px; color: #334155">Sí</td>
+                  <td style="padding: 12px; color: #5B6878">Sin registros</td>
+                  <td style="padding: 12px">
+                    
+                      <button type="button" role="switch" aria-checked="true" aria-label="Desactivar Resumen mensual" style="display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; font: 500 13px 'Inter', sans-serif; color: #0B6457; cursor: pointer; white-space: nowrap">
+                        <span style="width: 36px; height: 20px; border-radius: 999px; background: #10A08D; position: relative; display: inline-block"><span style="position: absolute; top: 2px; left: 18px; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Activo</button>
+                    
+                    
+                  </td>
+                  <td style="padding: 12px 20px; text-align: right; white-space: nowrap">
+                    <button type="button" aria-label="Editar Resumen mensual" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+                    </button>
+                    <button type="button" aria-label="Más acciones para Resumen mensual" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+                    </button>
+                  </td>
+                </tr>
+              
+                <tr style="border-top: 1px solid #EEF1F5">
+                  <td style="padding: 12px 20px">
+                    <div style="display: flex; flex-direction: column; gap: 2px">
+                      <span style="font-weight: 600">Lectura de medidores</span>
+                      <span style="font-size: 12px; color: #5B6878">#3 · Lecturas de inyección y retiro</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px"><span style="display: inline-flex; height: 24px; align-items: center; padding: 0 10px; border-radius: 6px; background: #EEF1F5; color: #334155; font-size: 12px; font-weight: 500; white-space: nowrap">Diaria</span></td>
+                  <td style="padding: 12px"><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #334155">Plantilla Medición</span><span style="font-size: 12px; color: #5B6878">Layout: Por fecha</span></div></td>
+                  <td style="padding: 12px; color: #334155">Sí</td>
+                  <td style="padding: 12px; color: #5B6878">Sin registros</td>
+                  <td style="padding: 12px">
+                    
+                      <button type="button" role="switch" aria-checked="true" aria-label="Desactivar Lectura de medidores" style="display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; font: 500 13px 'Inter', sans-serif; color: #0B6457; cursor: pointer; white-space: nowrap">
+                        <span style="width: 36px; height: 20px; border-radius: 999px; background: #10A08D; position: relative; display: inline-block"><span style="position: absolute; top: 2px; left: 18px; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Activo</button>
+                    
+                    
+                  </td>
+                  <td style="padding: 12px 20px; text-align: right; white-space: nowrap">
+                    <button type="button" aria-label="Editar Lectura de medidores" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+                    </button>
+                    <button type="button" aria-label="Más acciones para Lectura de medidores" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+                    </button>
+                  </td>
+                </tr>
+              
+                <tr style="border-top: 1px solid #EEF1F5">
+                  <td style="padding: 12px 20px">
+                    <div style="display: flex; flex-direction: column; gap: 2px">
+                      <span style="font-weight: 600">Disponibilidad de equipos</span>
+                      <span style="font-size: 12px; color: #5B6878">#4 · Inversores y aerogeneradores</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px"><span style="display: inline-flex; height: 24px; align-items: center; padding: 0 10px; border-radius: 6px; background: #EEF1F5; color: #334155; font-size: 12px; font-weight: 500; white-space: nowrap">Diaria</span></td>
+                  <td style="padding: 12px"><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #334155">Plantilla Disponibilidad</span><span style="font-size: 12px; color: #5B6878">Layout: Por fecha</span></div></td>
+                  <td style="padding: 12px; color: #334155">Sí</td>
+                  <td style="padding: 12px; color: #5B6878">Sin registros</td>
+                  <td style="padding: 12px">
+                    
+                      <button type="button" role="switch" aria-checked="true" aria-label="Desactivar Disponibilidad de equipos" style="display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; font: 500 13px 'Inter', sans-serif; color: #0B6457; cursor: pointer; white-space: nowrap">
+                        <span style="width: 36px; height: 20px; border-radius: 999px; background: #10A08D; position: relative; display: inline-block"><span style="position: absolute; top: 2px; left: 18px; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Activo</button>
+                    
+                    
+                  </td>
+                  <td style="padding: 12px 20px; text-align: right; white-space: nowrap">
+                    <button type="button" aria-label="Editar Disponibilidad de equipos" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+                    </button>
+                    <button type="button" aria-label="Más acciones para Disponibilidad de equipos" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+                    </button>
+                  </td>
+                </tr>
+              
+                <tr style="border-top: 1px solid #EEF1F5">
+                  <td style="padding: 12px 20px">
+                    <div style="display: flex; flex-direction: column; gap: 2px">
+                      <span style="font-weight: 600">Condiciones climáticas</span>
+                      <span style="font-size: 12px; color: #5B6878">#5 · Irradiancia, viento y temperatura</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px"><span style="display: inline-flex; height: 24px; align-items: center; padding: 0 10px; border-radius: 6px; background: #EEF1F5; color: #334155; font-size: 12px; font-weight: 500; white-space: nowrap">Diaria</span></td>
+                  <td style="padding: 12px"><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #334155">Plantilla Clima</span><span style="font-size: 12px; color: #5B6878">Layout: Por fecha</span></div></td>
+                  <td style="padding: 12px; color: #334155">Sí</td>
+                  <td style="padding: 12px; color: #5B6878">Sin registros</td>
+                  <td style="padding: 12px">
+                    
+                      <button type="button" role="switch" aria-checked="true" aria-label="Desactivar Condiciones climáticas" style="display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; font: 500 13px 'Inter', sans-serif; color: #0B6457; cursor: pointer; white-space: nowrap">
+                        <span style="width: 36px; height: 20px; border-radius: 999px; background: #10A08D; position: relative; display: inline-block"><span style="position: absolute; top: 2px; left: 18px; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Activo</button>
+                    
+                    
+                  </td>
+                  <td style="padding: 12px 20px; text-align: right; white-space: nowrap">
+                    <button type="button" aria-label="Editar Condiciones climáticas" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+                    </button>
+                    <button type="button" aria-label="Más acciones para Condiciones climáticas" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+                    </button>
+                  </td>
+                </tr>
+              
+                <tr style="border-top: 1px solid #EEF1F5">
+                  <td style="padding: 12px 20px">
+                    <div style="display: flex; flex-direction: column; gap: 2px">
+                      <span style="font-weight: 600">Informe de operación</span>
+                      <span style="font-size: 12px; color: #5B6878">#6 · Consolidado semanal por parque</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px"><span style="display: inline-flex; height: 24px; align-items: center; padding: 0 10px; border-radius: 6px; background: #EEF1F5; color: #334155; font-size: 12px; font-weight: 500; white-space: nowrap">Semanal</span></td>
+                  <td style="padding: 12px"><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #334155">Plantilla Operación</span><span style="font-size: 12px; color: #5B6878">Layout: Por fecha</span></div></td>
+                  <td style="padding: 12px; color: #334155">Sí</td>
+                  <td style="padding: 12px; color: #5B6878">Sin registros</td>
+                  <td style="padding: 12px">
+                    
+                      <button type="button" role="switch" aria-checked="true" aria-label="Desactivar Informe de operación" style="display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; font: 500 13px 'Inter', sans-serif; color: #0B6457; cursor: pointer; white-space: nowrap">
+                        <span style="width: 36px; height: 20px; border-radius: 999px; background: #10A08D; position: relative; display: inline-block"><span style="position: absolute; top: 2px; left: 18px; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Activo</button>
+                    
+                    
+                  </td>
+                  <td style="padding: 12px 20px; text-align: right; white-space: nowrap">
+                    <button type="button" aria-label="Editar Informe de operación" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+                    </button>
+                    <button type="button" aria-label="Más acciones para Informe de operación" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+                    </button>
+                  </td>
+                </tr>
+              
+                <tr style="border-top: 1px solid #EEF1F5">
+                  <td style="padding: 12px 20px">
+                    <div style="display: flex; flex-direction: column; gap: 2px">
+                      <span style="font-weight: 600">Inspección de paneles</span>
+                      <span style="font-size: 12px; color: #5B6878">#7 · Limpieza y daños visibles</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px"><span style="display: inline-flex; height: 24px; align-items: center; padding: 0 10px; border-radius: 6px; background: #EEF1F5; color: #334155; font-size: 12px; font-weight: 500; white-space: nowrap">Diaria</span></td>
+                  <td style="padding: 12px"><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #334155">Plantilla Inspección</span><span style="font-size: 12px; color: #5B6878">Layout: Por característica</span></div></td>
+                  <td style="padding: 12px; color: #334155">Sí</td>
+                  <td style="padding: 12px; color: #5B6878">Sin registros</td>
+                  <td style="padding: 12px">
+                    
+                      <button type="button" role="switch" aria-checked="true" aria-label="Desactivar Inspección de paneles" style="display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; font: 500 13px 'Inter', sans-serif; color: #0B6457; cursor: pointer; white-space: nowrap">
+                        <span style="width: 36px; height: 20px; border-radius: 999px; background: #10A08D; position: relative; display: inline-block"><span style="position: absolute; top: 2px; left: 18px; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Activo</button>
+                    
+                    
+                  </td>
+                  <td style="padding: 12px 20px; text-align: right; white-space: nowrap">
+                    <button type="button" aria-label="Editar Inspección de paneles" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+                    </button>
+                    <button type="button" aria-label="Más acciones para Inspección de paneles" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+                    </button>
+                  </td>
+                </tr>
+              
+                <tr style="border-top: 1px solid #EEF1F5">
+                  <td style="padding: 12px 20px">
+                    <div style="display: flex; flex-direction: column; gap: 2px">
+                      <span style="font-weight: 600">Mantenimiento de turbinas</span>
+                      <span style="font-size: 12px; color: #5B6878">#8 · Intervenciones programadas</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px"><span style="display: inline-flex; height: 24px; align-items: center; padding: 0 10px; border-radius: 6px; background: #EEF1F5; color: #334155; font-size: 12px; font-weight: 500; white-space: nowrap">Diaria</span></td>
+                  <td style="padding: 12px"><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #334155">Plantilla Inspección</span><span style="font-size: 12px; color: #5B6878">Layout: Por característica</span></div></td>
+                  <td style="padding: 12px; color: #334155">Sí</td>
+                  <td style="padding: 12px; color: #5B6878">Sin registros</td>
+                  <td style="padding: 12px">
+                    
+                      <button type="button" role="switch" aria-checked="true" aria-label="Desactivar Mantenimiento de turbinas" style="display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; font: 500 13px 'Inter', sans-serif; color: #0B6457; cursor: pointer; white-space: nowrap">
+                        <span style="width: 36px; height: 20px; border-radius: 999px; background: #10A08D; position: relative; display: inline-block"><span style="position: absolute; top: 2px; left: 18px; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Activo</button>
+                    
+                    
+                  </td>
+                  <td style="padding: 12px 20px; text-align: right; white-space: nowrap">
+                    <button type="button" aria-label="Editar Mantenimiento de turbinas" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+                    </button>
+                    <button type="button" aria-label="Más acciones para Mantenimiento de turbinas" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+                    </button>
+                  </td>
+                </tr>
+              
+                <tr style="border-top: 1px solid #EEF1F5">
+                  <td style="padding: 12px 20px">
+                    <div style="display: flex; flex-direction: column; gap: 2px">
+                      <span style="font-weight: 600">Registro de incidentes</span>
+                      <span style="font-size: 12px; color: #5B6878">#9 · Fallas y detenciones</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px"><span style="display: inline-flex; height: 24px; align-items: center; padding: 0 10px; border-radius: 6px; background: #EEF1F5; color: #334155; font-size: 12px; font-weight: 500; white-space: nowrap">Diaria</span></td>
+                  <td style="padding: 12px"><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #334155">Plantilla Base</span><span style="font-size: 12px; color: #5B6878">Layout: Por característica</span></div></td>
+                  <td style="padding: 12px; color: #334155">Sí</td>
+                  <td style="padding: 12px; color: #5B6878">Sin registros</td>
+                  <td style="padding: 12px">
+                    
+                      <button type="button" role="switch" aria-checked="true" aria-label="Desactivar Registro de incidentes" style="display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; font: 500 13px 'Inter', sans-serif; color: #0B6457; cursor: pointer; white-space: nowrap">
+                        <span style="width: 36px; height: 20px; border-radius: 999px; background: #10A08D; position: relative; display: inline-block"><span style="position: absolute; top: 2px; left: 18px; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Activo</button>
+                    
+                    
+                  </td>
+                  <td style="padding: 12px 20px; text-align: right; white-space: nowrap">
+                    <button type="button" aria-label="Editar Registro de incidentes" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+                    </button>
+                    <button type="button" aria-label="Más acciones para Registro de incidentes" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+                    </button>
+                  </td>
+                </tr>
+              
+                <tr style="border-top: 1px solid #EEF1F5">
+                  <td style="padding: 12px 20px">
+                    <div style="display: flex; flex-direction: column; gap: 2px">
+                      <span style="font-weight: 600">Prueba app móvil</span>
+                      <span style="font-size: 12px; color: #5B6878">#10 · Piloto de captura en terreno</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px"><span style="display: inline-flex; height: 24px; align-items: center; padding: 0 10px; border-radius: 6px; background: #EEF1F5; color: #334155; font-size: 12px; font-weight: 500; white-space: nowrap">Diaria</span></td>
+                  <td style="padding: 12px"><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #334155">Plantilla Base</span><span style="font-size: 12px; color: #5B6878">Layout: Por característica</span></div></td>
+                  <td style="padding: 12px; color: #334155">Sí</td>
+                  <td style="padding: 12px; color: #5B6878">Sin registros</td>
+                  <td style="padding: 12px">
+                    
+                    
+                      <button type="button" role="switch" aria-checked="false" aria-label="Activar Prueba app móvil" style="display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; font: 500 13px 'Inter', sans-serif; color: #5B6878; cursor: pointer; white-space: nowrap">
+                        <span style="width: 36px; height: 20px; border-radius: 999px; background: #CBD3DD; position: relative; display: inline-block"><span style="position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Inactivo</button>
+                    
+                  </td>
+                  <td style="padding: 12px 20px; text-align: right; white-space: nowrap">
+                    <button type="button" aria-label="Editar Prueba app móvil" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+                    </button>
+                    <button type="button" aria-label="Más acciones para Prueba app móvil" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+                    </button>
+                  </td>
+                </tr>
+              
+                <tr style="border-top: 1px solid #EEF1F5">
+                  <td style="padding: 12px 20px">
+                    <div style="display: flex; flex-direction: column; gap: 2px">
+                      <span style="font-weight: 600">Consumo auxiliar</span>
+                      <span style="font-size: 12px; color: #5B6878">#11 · Energía consumida por la planta</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px"><span style="display: inline-flex; height: 24px; align-items: center; padding: 0 10px; border-radius: 6px; background: #EEF1F5; color: #334155; font-size: 12px; font-weight: 500; white-space: nowrap">Diaria</span></td>
+                  <td style="padding: 12px"><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #334155">Plantilla Base</span><span style="font-size: 12px; color: #5B6878">Layout: Por característica</span></div></td>
+                  <td style="padding: 12px; color: #334155">Sí</td>
+                  <td style="padding: 12px; color: #5B6878">Sin registros</td>
+                  <td style="padding: 12px">
+                    
+                      <button type="button" role="switch" aria-checked="true" aria-label="Desactivar Consumo auxiliar" style="display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; font: 500 13px 'Inter', sans-serif; color: #0B6457; cursor: pointer; white-space: nowrap">
+                        <span style="width: 36px; height: 20px; border-radius: 999px; background: #10A08D; position: relative; display: inline-block"><span style="position: absolute; top: 2px; left: 18px; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Activo</button>
+                    
+                    
+                  </td>
+                  <td style="padding: 12px 20px; text-align: right; white-space: nowrap">
+                    <button type="button" aria-label="Editar Consumo auxiliar" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+                    </button>
+                    <button type="button" aria-label="Más acciones para Consumo auxiliar" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+                    </button>
+                  </td>
+                </tr>
+              
+                <tr style="border-top: 1px solid #EEF1F5">
+                  <td style="padding: 12px 20px">
+                    <div style="display: flex; flex-direction: column; gap: 2px">
+                      <span style="font-weight: 600">Formulario de prueba</span>
+                      <span style="font-size: 12px; color: #5B6878">#12 · Uso interno</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px"><span style="display: inline-flex; height: 24px; align-items: center; padding: 0 10px; border-radius: 6px; background: #EEF1F5; color: #334155; font-size: 12px; font-weight: 500; white-space: nowrap">Diaria</span></td>
+                  <td style="padding: 12px"><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #334155">Plantilla Base</span><span style="font-size: 12px; color: #5B6878">Layout: Por característica</span></div></td>
+                  <td style="padding: 12px; color: #334155">Sí</td>
+                  <td style="padding: 12px; color: #5B6878">Sin registros</td>
+                  <td style="padding: 12px">
+                    
+                    
+                      <button type="button" role="switch" aria-checked="false" aria-label="Activar Formulario de prueba" style="display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; font: 500 13px 'Inter', sans-serif; color: #5B6878; cursor: pointer; white-space: nowrap">
+                        <span style="width: 36px; height: 20px; border-radius: 999px; background: #CBD3DD; position: relative; display: inline-block"><span style="position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Inactivo</button>
+                    
+                  </td>
+                  <td style="padding: 12px 20px; text-align: right; white-space: nowrap">
+                    <button type="button" aria-label="Editar Formulario de prueba" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+                    </button>
+                    <button type="button" aria-label="Más acciones para Formulario de prueba" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: #4A5666; cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>
+                    </button>
+                  </td>
+                </tr>
+              
+            </tbody>
+          </table>
+        </div>
+        <div style="padding: 14px 20px; border-top: 1px solid #E4E8EE; font-size: 13px; color: #5B6878">Mostrando 12 de 12 formularios</div>
+      </section>
+    </div>
+  </main>
+</div>
+<script>
+document.addEventListener('submit', function (e) { e.preventDefault(); });
+document.addEventListener('click', function (e) { var a = e.target.closest('a[href="#"]'); if (a) e.preventDefault(); });
+try { parent.postMessage({ formiaScreen: "Formularios" }, '*'); } catch (e) {}
+</script>
+</body>
+</html>
